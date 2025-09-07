@@ -1,0 +1,17 @@
+@font-face {
+    font-family: "Janna LT";
+    // وظيفة local هي تحميل هذا الخط من حاسوب المستخدم إن كان موجوداً عليه بدلاً من تحميله من المصادر البعيدة
+    src: local() url('../fonts/janna.woff') format("woff"); 
+    font-weight: normal;
+}
+
+@font-face {
+    font-family: "Janna LT";
+    // وظيفة local هي تحميل هذا الخط من حاسوب المستخدم إن كان موجوداً عليه بدلاً من تحميله من المصادر البعيدة
+    src: local() url('../fonts/janna-bold.woff') format("woff"); 
+    font-weight: bold;
+}
+
+$family-heading: "Janna LT", "Helvetica Neue", "Segoe UI", sans-serif; 
+$family-content: -apple-system,BlinkMacSystemFont,"Helvetica Neue","Geeza pro","Segoe UI", Roboto, Oxygen-Sans, Ubuntu, sans-serif;
+
