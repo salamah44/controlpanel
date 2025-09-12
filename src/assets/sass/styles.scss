@@ -3,15 +3,14 @@
 @import "config/colors.scss"; 
 
 @import "utilites/spacing.scss"; 
+@import "utilites/mixin-card.scss"; 
 
 @import "base/fonts.scss"; 
 @import "base/global.scss"; 
 @import "base/typography.scss"; 
 @import "base/links.scss"; 
 
-$background-color: silver; 
+@import "components/components"; 
+@import "components/demo.scss"; 
 
-body {
-    background-color: $background-color;
-}
 
