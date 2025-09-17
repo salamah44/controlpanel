@@ -1,14 +1,134 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>الصفحة الرئيسية</title>
 </head>
+
 <body>
-    <div style="font-family: sans-serif;">
-        <h1>مرحباً بكم  في مسار تطوير واجهات لوحة تحكم، تم التحزيم عبر خادم ويباك المحلي - آخر تحديث</h1>
-        <button>زر تجريبي</button>
+    <div class="page-container">
+
+        <sidebar></sidebar>
+
+        <div class="main-page">
+            <header class="home-intro">
+                <h2 class="welcome-tag">
+                    مرحبا أحمد، أتمنى أنك تقضي يوما جميلا. <br>
+                    شاهد آخر ما حدث في متجرك
+                </h2>
+
+                <summary></summary>
+
+            </header>
+
+            <actions></actions>
+
+            <div class="c-card">
+                <h3 class="c-card__title">معلومات الشحن غير موجودة</h3>
+                <a href="" class="c-btn c-btn--primary c-card__action">ربط معلومات الشحن</a>
+                <p class="c-card__desc">
+                    إن معلومات الشحن غير متوفرة، لقد سبق وقمت بإعداد موقعك بجعله يبيع أغراض فعلية، عليك بملئ معلومات
+                    الشحن في متجر حتى يتاح لعكاظ معرفة كيفية توفير الشحن لزبائنك
+                </p>
+            </div>
+
+            <banner></banner>
+
+            <chart></chart>
+
+            <div class="c-tabs js-tabs">
+                <div class="c-tabs__control">
+                    <span class="c-tabs__tab js-tab-link is-active" data-index="orders">طلبات بحاجة لمراجعة</span>
+                    <span class="c-tabs__tab js-tab-link" data-index="products">منتجات على وشك النفاد</span>
+                    <span class="c-tabs__tab js-tab-link" data-index="clients">زبائن جدد</span>
+                </div>
+                <div class="c-tabs__content">
+                    <div class="c-tabs__tabarea js-tab-area is-active" data-indexed="orders">
+                        <div class="c-list">
+                            <img src="assets/images/black-shirt.jpg" alt="قميص أسود" class="c-list__media">
+                            <span class="c-list__data">قميص أسود M</span>
+                            <span class="c-list__data">أحمد عبدالله</span>
+                            <span class="c-list__data">السعودية، الرياض</span>
+                            <span class="c-list__data">19.99$</span>
+                            <div class="c-list__actions">
+                                <a href="#" class="c-list__action c-btn c-btn--small c-btn--primary">تم الشحن</a>
+                                <a href="#" class="c-list__action c-btn c-btn--small c-btn--">تواصل</a>
+                                <a href="#" class="c-list__action c-btn c-btn--small c-btn--destructive">حذف الطلب</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="c-tabs__tabarea js-tab-area" data-indexed="products">
+                        <div class="c-list">
+                            <img src="assets/images/black-shirt.jpg" alt="قميص أسود" class="c-list__media">
+                            <span class="c-list__data">قميص أسود M</span>
+                            <span class="c-list__data">أحمد عبدالله</span>
+                            <span class="c-list__data">السعودية، الرياض</span>
+                            <span class="c-list__data">19.99$</span>
+                            <div class="c-list__actions">
+                                <a href="#" class="c-list__action c-btn c-btn--small c-btn--primary">تم الشحن</a>
+                                <a href="#" class="c-list__action c-btn c-btn--small c-btn--">تواصل</a>
+                                <a href="#" class="c-list__action c-btn c-btn--small c-btn--destructive">حذف الطلب</a>
+                            </div>
+                        </div>
+                        <div class="c-list">
+                            <img src="assets/images/black-shirt.jpg" alt="قميص أسود" class="c-list__media">
+                            <span class="c-list__data">قميص أسود M</span>
+                            <span class="c-list__data">أحمد عبدالله</span>
+                            <span class="c-list__data">السعودية، الرياض</span>
+                            <span class="c-list__data">19.99$</span>
+                            <div class="c-list__actions">
+                                <a href="#" class="c-list__action c-btn c-btn--small c-btn--primary">تم الشحن</a>
+                                <a href="#" class="c-list__action c-btn c-btn--small c-btn--">تواصل</a>
+                                <a href="#" class="c-list__action c-btn c-btn--small c-btn--destructive">حذف الطلب</a>
+                            </div>
+                        </div>
+                        <div class="c-list">
+                            <img src="assets/images/black-shirt.jpg" alt="قميص أسود" class="c-list__media">
+                            <span class="c-list__data">قميص أسود M</span>
+                            <span class="c-list__data">أحمد عبدالله</span>
+                            <span class="c-list__data">السعودية، الرياض</span>
+                            <span class="c-list__data">19.99$</span>
+                            <div class="c-list__actions">
+                                <a href="#" class="c-list__action c-btn c-btn--small c-btn--primary">تم الشحن</a>
+                                <a href="#" class="c-list__action c-btn c-btn--small c-btn--">تواصل</a>
+                                <a href="#" class="c-list__action c-btn c-btn--small c-btn--destructive">حذف الطلب</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="c-tabs__tabarea js-tab-area" data-indexed="clients">
+                        <div class="c-list">
+                            <img src="assets/images/black-shirt.jpg" alt="قميص أسود" class="c-list__media">
+                            <span class="c-list__data">قميص أسود M</span>
+                            <span class="c-list__data">أحمد عبدالله</span>
+                            <span class="c-list__data">السعودية، الرياض</span>
+                            <span class="c-list__data">19.99$</span>
+                            <div class="c-list__actions">
+                                <a href="#" class="c-list__action c-btn c-btn--small c-btn--primary">تم الشحن</a>
+                                <a href="#" class="c-list__action c-btn c-btn--small c-btn--">تواصل</a>
+                                <a href="#" class="c-list__action c-btn c-btn--small c-btn--destructive">حذف الطلب</a>
+                            </div>
+                        </div>
+                        <div class="c-list">
+                            <img src="assets/images/black-shirt.jpg" alt="قميص أسود" class="c-list__media">
+                            <span class="c-list__data">قميص أسود M</span>
+                            <span class="c-list__data">أحمد عبدالله</span>
+                            <span class="c-list__data">السعودية، الرياض</span>
+                            <span class="c-list__data">19.99$</span>
+                            <div class="c-list__actions">
+                                <a href="#" class="c-list__action c-btn c-btn--small c-btn--primary">تم الشحن</a>
+                                <a href="#" class="c-list__action c-btn c-btn--small c-btn--">تواصل</a>
+                                <a href="#" class="c-list__action c-btn c-btn--small c-btn--destructive">حذف الطلب</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <help></help>
+        </div>
     </div>
 </body>
+
 </html>
